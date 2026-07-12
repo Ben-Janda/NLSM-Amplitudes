@@ -1,3 +1,3 @@
-# NLSM amplitudy
+# NLSM (Non Linear Sigma Model) Amplitudes Resources
 
-Pomocné kódy použité v diplomové práci.
+This repository contains codes used for writing diploma thesis on the topic of extended NLSM amplitudes.
