@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+build/
+dist/
+
+# --- Wolfram Mathematica ---
+*.nb~
+*.cdf~
+*.wl~
+*.m~
+*.mx
+*.out
+
+# --- FORM ---
+# Temporary files / outputs
+*.log
+*.sav
+*.tmp
+*.sort
+
+# --- Local package BGap ---
+Z-theory/BGap/
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
