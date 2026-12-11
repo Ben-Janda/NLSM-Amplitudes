@@ -6,16 +6,12 @@
         Format 250;
         Off statistics;
 
-        #include- BGap/BGap.h
+        #include- BGap.h
 
 * left/right are the integration domain/integrand
 * modify accordingly
-        L [Z(1234|1234)] = Zint(1,2,3,4,[p],1,2,3,4);
-        L [Z(1234|1243)] = Zint(1,2,3,4,[p],1,2,4,3);
-        L [Z(1234|1423)] = Zint(1,2,3,4,[p],1,4,2,3);
-        L [Z(1234|1432)] = Zint(1,2,3,4,[p],1,4,3,2);
-        L [Z(1234|1342)] = Zint(1,2,3,4,[p],1,3,4,2);
-        L [Z(1234|1324)] = Zint(1,2,3,4,[p],1,3,2,4);
+        L [Z(123|123)] = Zint(1,2,3,[p],1,2,3);
+        L [Z(123|213)] = Zint(1,2,3,[p],2,1,3);
 
 * the number here is the alpha' order (allowed range 1,...,7)
 * If you want the field theory limit, set it to 1
