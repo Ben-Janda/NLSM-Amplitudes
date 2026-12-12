@@ -10,8 +10,8 @@
 
 * left/right are the integration domain/integrand
 * modify accordingly
-        L [Z(123|123)] = Zint(1,2,3,[p],1,2,3);
-        L [Z(123|213)] = Zint(1,2,3,[p],2,1,3);
+        L [Zint(1,2,3,[p],1,2,3)] = Zint(1,2,3,[p],1,2,3);
+        L [Zint(1,2,3,[p],2,1,3)] = Zint(1,2,3,[p],2,1,3);
 
 * the number here is the alpha' order (allowed range 1,...,7)
 * If you want the field theory limit, set it to 1
