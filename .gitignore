@@ -29,7 +29,7 @@ dist/
 *.sort
 
 # --- Local package BGap ---
-Z-theory/Non-Abelian/BGap/
+Z-theory/BGap/
 
 # --- OS / Editor ---
 .DS_Store

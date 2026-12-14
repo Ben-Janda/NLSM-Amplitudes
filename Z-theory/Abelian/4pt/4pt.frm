@@ -1,15 +1,25 @@
 *
 * This program computes the alpha' expansion of disk integrals
 * using the method described in 1609.07078. The procedures that
-* do all the work are in the file BGap.h
+* do all the work are in the file BGap.h.
 *
+* To make these programs work, you need to have the BGap package
+* in the directory Z-theory/BGap. You can get it from the link
+* https://repo.or.cz/BGap.git
+* Authors of BGap are: Carlos R. Mafra and Oliver Schlotterer.
+*
+* All .frm files contained in Z-theory directory could be run at
+* once by executing the script Z-theory/run_all.sh.
+*
+
         Format 250;
         Off statistics;
 
         #include- BGap.h
 
-* left/right are the integration domain/integrand
-* modify accordingly
+* Abelian Z-integrals are defined as the sum over all permutations in the
+* integration domain.
+
         Function perm;
 
         L [Z_X(1,2,3,4)] = perm(2,3,4) + perm(2,4,3) + perm(3,2,4)
@@ -17,8 +27,8 @@
 
         id perm(?a) = Zint(1,?a,[p],1,2,3,4);
 
-* the number here is the alpha' order (allowed range 1,...,7)
-* If you want the field theory limit, set it to 1
+* Order alpha'^2 is enough for our purposes, but you can go up to order 7.
+
         #call BGexpand(2)
 
         bracket zeta2,zeta3,zeta5,zeta7;
